@@ -6,7 +6,7 @@ public:
         int ans = 0;
         for (int i = n - 2; i >= 0; i--) {
             for (int j = m - 2; j > 0; j--) {
-                // bottomUp[i][j] = 0;
+                bottomUp[i][j] = 0;
                 if (grid[i][j] == 1) {
                     int mn = min(bottomUp[i+1][j], min(bottomUp[i+1][j-1], bottomUp[i+1][j+1]));
                     bottomUp[i][j] = mn + 1;
